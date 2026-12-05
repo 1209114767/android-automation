@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#F7F5EF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#EEF1EE</color>
+    <color name="primary">#0F4C45</color>
+    <color name="primary_soft">#DCEBE6</color>
+    <color name="accent">#9A4A1F</color>
+    <color name="accent_soft">#F4E1D5</color>
+    <color name="text_primary">#17201E</color>
+    <color name="text_secondary">#47534F</color>
+    <color name="text_muted">#6A7772</color>
+    <color name="border">#DDE3DF</color>
+    <color name="success">#2E7D4F</color>
+    <color name="warning">#9A4A1F</color>
+    <color name="error">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
